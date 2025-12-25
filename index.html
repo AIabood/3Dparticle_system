@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive 3D Particle System</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- MediaPipe Dependencies (Globals) -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <video id="video-element" playsinline></video>
+    
+    <div id="ui-overlay">
+        <div class="instruction">👋 Show hand to interact | 👌 Pinch to expand | ✊ Fist to change Color</div>
+        <div class="instruction">✌️ Victory: Heart | 🖐 Open: Flower | 🤘 Rock: Saturn | ☝️ Point: Firework</div>
+        <div id="status-text" class="status">Initializing Camera...</div>
+    </div>
+
+    <!-- Main Module -->
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
